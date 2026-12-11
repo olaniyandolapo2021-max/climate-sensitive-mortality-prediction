@@ -15,10 +15,10 @@ Using **15 years of mortality and daily meteorological data (October 2007 – De
 
 ---
 
-## 🔍 Key Discoveries & Plain-English Insights
+## 🔍 Key Discoveries & Insights
 * **Two-Thirds of All Deaths Are Climate-Sensitive:** Out of **3,146 total deaths**, **2,047 (65.07%)** were linked to climate-sensitive illnesses, affecting both **Rural (`65.67%`)** and **Peri-urban (`64.05%`)** zones. Rural communities carry **63.26%** of the total climate-sensitive death volume (`1,295` vs. `752`).
 * **Children Under Age 5 Bear the Overwhelming Burden:** `age` is the single strongest predictor (`p = 1.56 × 10⁻¹⁰⁸`, median age **1.0 year** for climate-sensitive deaths vs. **46.0 years** for other causes). Children aged **0–4 years** suffer an **83.6% climate-sensitive fatality share** and account for **70.8% (`1,449` of `2,047`)** of all climate-sensitive deaths across every zone.
-* **Danger Peaks 14 Days After Heavy Rain—Not on the Same Day:** Same-day rainfall and temperature showed almost zero predictive signal on the exact day of death. However, **14-day cumulative rainfall (`rain_roll_14d`)** and **14-day rolling maximum temperature (`max_temp_roll_14d`)** ranked as the **#2 and #3 strongest predictors**—confirming that post-rainfall mosquito breeding and water contamination trigger fatal illnesses roughly two weeks later.
+* **Danger Peaks 14 Days After Heavy Rain—Not on the Same Day:** Same-day rainfall and temperature showed almost zero predictive signal on the exact day of death. However, **14-day cumulative rainfall (`rain_roll_14d`)** and **14-day rolling maximum temperature (`max_temp_roll_14d`)** ranked as the 2nd and 3rd strongest predictors**—confirming that post-rainfall mosquito breeding and water contamination trigger fatal illnesses roughly two weeks later.
 * **Year-Round Risk With Post-Rain Surges:** Climate-sensitive mortality stays above **60% in every calendar month**, peaking in **November** (immediately following the October rains) and **January**.
 
 ---
