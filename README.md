@@ -48,10 +48,6 @@ Using **15 years of mortality and daily meteorological data (October 2007 – De
 
 ---
 
-## 🚀 How to Run Locally
-```bash
-git clone https://github.com
-cd climate-sensitive-mortality-prediction
-pip install pandas numpy scipy scikit-learn matplotlib seaborn jupyter
-jupyter notebook
-```
+## Author
+Olaniyan Dolapo Daniel
+Capstone Project – Data Science & Machine Learning
